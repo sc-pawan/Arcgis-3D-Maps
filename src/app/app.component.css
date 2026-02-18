@@ -1,0 +1,14 @@
+@import 'https://js.arcgis.com/4.24/esri/themes/light/main.css';
+
+.map-container {
+  padding: 0;
+  margin: 0;
+  height: 100vh; /* This is vital */
+  width: 100%;
+}
+
+/* Ensure parent elements also have height */
+html, body {
+  height: 100%;
+  margin: 0;
+}
